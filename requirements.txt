@@ -1,0 +1,9 @@
+autogen-agentchat
+autogen-agentchat[gemini]
+autogen-core
+autogen-ext
+asyncio
+dotenv
+tiktoken
+openai
+
